@@ -1,0 +1,31 @@
+{
+  "name": "temporal",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon .",
+    "prod": "node .",
+    "init-db": "node scripts/initData.js",
+    "insert-users": "node scripts/insertTestUsers.js",
+    "validate": "node scripts/validate-connections.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "firebase-admin": "^13.5.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.19.0",
+    "nodemailer": "^6.9.4",
+    "nodemon": "^3.1.10",
+    "redis": "^4.6.11"
+  }
+}

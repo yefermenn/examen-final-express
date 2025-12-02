@@ -1,0 +1,37 @@
+# Dependencias
+node_modules/
+package-lock.json
+npm-debug.log
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archivos de respaldo
+*.bak
+*.backup
+*.old
+
+# Docker (respaldos)
+docker-compose.yaml.bak
+Dockerfile.bak
+
+# Base de datos local
+.mongodb/
+.redis/
