@@ -6,7 +6,6 @@ import { dirname, join } from 'path';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
-const configPath = join(__dirname, '../config/apuesta-9bcb9-firebase-adminsdk-fbsvc-6550e60341.json');
 
 const serviceAccount = JSON.parse(readFileSync(configPath, "utf-8"));
 
